@@ -2,6 +2,8 @@
 
 Made for Arduino Nano 33 IoT.
 
+![Wiring](asrobtimbre-wiring.jpg)
+
 ## Usage
 
 - Bluetooth via App: <https://github.com/asrob-uc3m/asrob-app/releases>
