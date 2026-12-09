@@ -4,7 +4,8 @@ Made for Arduino Nano 33 IoT.
 
 ## Usage
 
-- [http://192.168.4.1](http://192.168.4.1)
+- Bluetooth via App: <https://github.com/asrob-uc3m/asrob-app/releases>
+- Wifi (SSID: asrobtimbre) via browser: <http://192.168.4.1>
 
 ## Installation
 
